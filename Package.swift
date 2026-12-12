@@ -3,7 +3,7 @@ import PackageDescription
 
 let user = "MeiloonApp"
 let repo = "MLControlSDK-iOS"
-let tag = "1.0.13"
+let tag = "1.0.14"
 let baseURL = "https://github.com/\(user)/\(repo)/releases/download/\(tag)"
 
 let package = Package(
@@ -26,7 +26,7 @@ let package = Package(
         .binaryTarget(
             name: "MLControlCore",
             url: "\(baseURL)/MLControlCore.xcframework.zip",
-            checksum: "1661d77eb3f0d7e6180149f871f2e600e53f0b5916de3eee02177f299bd1eadd"
+            checksum: "19f86f51ff2dd67c49b322b8b3df018f240439b26871fd133eb8fad48da81f53"
         ),
         .binaryTarget(
             name: "JL_BLEKit",
